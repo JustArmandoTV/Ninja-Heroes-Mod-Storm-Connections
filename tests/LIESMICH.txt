@@ -1,0 +1,22 @@
+Offline-Tests (bauen im Ordner ninja_heroes, die .exe im Ordner tests starten: cd tests && ./test_ablauf.exe):
+
+  Kollision (nh_col.h + Storm-4-Daten):
+    x86_64-w64-mingw32-gcc -O2 -Wall -Wextra -Idll -o tests/test_col.exe tests/test_col.c -lm && tests/test_col.exe
+
+  Ganzer DLL-Ablauf inkl. Freilauf, Laden-Tuer und (v54) Ninja Battle Abschnitt 10 (bindet dll/ninjaheroes.c ein,
+  Spielfunktionen nachgebaut):
+    x86_64-w64-mingw32-gcc -O2 -Wall -Wno-unused-function -Wno-unused-variable -Idll -o tests/test_ablauf.exe tests/test_ablauf.c -lm && tests/test_ablauf.exe
+
+  Laden (v51, Kaufen im Bandai-Warenhaus):
+    x86_64-w64-mingw32-gcc -O2 -Wall -Wextra -Idll -o tests/test_shop.exe tests/test_shop.c -lm && (cd tests && ./test_shop.exe)
+
+  Ninja-Werkzeuge (v52, Startmenue-Punkt 1, Palette):
+    x86_64-w64-mingw32-gcc -O2 -Wall -Wextra -Idll -o tests/test_ning.exe tests/test_ning.c -lm && (cd tests && ./test_ning.exe)
+
+  Symbol-Lader im Hub (v53):
+    x86_64-w64-mingw32-gcc -O2 -Wall -Wextra -Idll -o tests/test_xfbin.exe tests/test_xfbin.c -lm && (cd tests && ./test_xfbin.exe)
+
+  Item-Liste:
+    x86_64-w64-mingw32-gcc -O2 -Wall -Wno-unused-function -Wno-unused-variable -Idll -o tests/test_items.exe tests/test_items.c -lm && (cd tests && ./test_items.exe)
+
+Alle muessen mit "ALLE TESTS OK" enden.

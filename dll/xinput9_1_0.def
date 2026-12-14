@@ -1,0 +1,4 @@
+LIBRARY XInput9_1_0.dll
+EXPORTS
+    XInputGetState
+    XInputSetState

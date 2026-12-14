@@ -1,0 +1,202 @@
+Ninja Battles - 200 ausgedachte Spielernamen (tools/gen_player_names.py, v58)
+
+  1  TheFrozenPanda
+  2  zero-sky-shinobi
+  3  Kumo_Gamer
+  4  happy.monk
+  5  GOLD-HUNTER
+  6  GHOST-RAVEN
+  7  DARK_four-STORM
+  8  ToxicOni84
+  9  mad.tofu
+ 10  SENSEI_five0
+ 11  xX_Genin_Xx
+ 12  STAR-HYDRA
+ 13  RONIN_three3
+ 14  Lost_Viper
+ 15  xX_Chidori_Xx
+ 16  WATER_five-RAVEN
+ 17  Savage_Slug
+ 18  TheSuperRookie
+ 19  SushiMan77
+ 20  Mizu_Bandit
+ 21  Chidori_Fighter
+ 22  TheLuckyMochi
+ 23  RoyalChunin41
+ 24  eight-night-ronin
+ 25  xX_Shinobi_Xx
+ 26  ironShinobi
+ 27  STORM-WOLF
+ 28  Ronin_Tofu
+ 29  DARK_one-SLUG
+ 30  HONO_x9
+ 31  big.legend
+ 32  NOVA_two-VIPER
+ 33  xX_Rasen_Xx
+ 34  RASEN_zero5
+ 35  TofuPro22
+ 36  Rasen_Samurai
+ 37  WIND_three-FOX
+ 38  noob.pixel
+ 39  Lucky_Scorpion
+ 40  RED_seven-RUNNER
+ 41  Noob_Dragon
+ 42  hidden.rookie
+ 43  RASEN_seven2
+ 44  TheHiddenSamurai
+ 45  xX_Oni_Xx
+ 46  two-wind-rasen
+ 47  SavageKami80
+ 48  Chunin_Samurai
+ 49  omegaNinja
+ 50  HeroLord23
+ 51  SHADOW-VORTEX
+ 52  SHADOW-BLADE
+ 53  GOLD_ten-WOLF
+ 54  ten-sky-hono
+ 55  BLAZE-SCORPION
+ 56  lost.kitten
+ 57  HiddenSensei42
+ 58  PlayerFox22
+ 59  zero-stone-kumo
+ 60  BLACK-TOAD
+ 61  lucky.pirate
+ 62  QueenFox1
+ 63  xX_Kitsune_Xx
+ 64  xX_Kage_Xx
+ 65  zero-ghost-anbu
+ 66  sunYami
+ 67  Kaze_Kitten
+ 68  Kitsune_Kitten
+ 69  xX_Shuriken_Xx
+ 70  Clumsy_Tempest
+ 71  Brave_Cobra
+ 72  Wild_Falcon
+ 73  xX_Jutsu_Xx
+ 74  TheBigMaster
+ 75  LastKibaku59
+ 76  ANBU_seven8
+ 77  Pro_Hunter
+ 78  AngryKunai65
+ 79  SuperChakra10
+ 80  Angry_Spider
+ 81  Oni_Mochi
+ 82  GENIN_nine2
+ 83  Hyper_Claw
+ 84  Jutsu_Panda
+ 85  Mizu_Legend
+ 86  MysticHokage28
+ 87  OMEGA_nine-VORTEX
+ 88  LoneKaze19
+ 89  silverChunin
+ 90  PrinceFox99
+ 91  x-black-kunai
+ 92  BanditPro88
+ 93  NOVA_one-LYNX
+ 94  xX_Hikari_Xx
+ 95  WAVE-PANTHER
+ 96  Wild_Scorpion
+ 97  Shinobi_Wizard
+ 98  lone.pixel
+ 99  HyperChakra86
+100  NoobYami85
+101  CookieFan360
+102  ZERO-SCORPION
+103  QueenFox360
+104  STONE_ten-RUNNER
+105  xX_Chunin_Xx
+106  STORM_seven-STORM
+107  one-sky-shuriken
+108  stormKumo
+109  Hikari_Wizard
+110  Mad_Fang
+111  TheMadPirate
+112  hidden.panda
+113  one-neon-shuriken
+114  SuperHokage87
+115  ZERO_two-FANG
+116  PandaFan77
+117  Chunin_Dango
+118  SavageNinja92
+119  AngrySenpai14
+120  MonkGirl100
+121  QueenMan777
+122  BigKaze73
+123  Mega_Hunter
+124  Little_Viper
+125  Royal_Striker
+126  KATANA_x7
+127  SKY-COBRA
+128  SHARINGAN_four8
+129  Kunai_Potato
+130  three-stone-hono
+131  CosmicTora88
+132  ONI_eight2
+133  Kibaku_Pirate
+134  Sleepy_Viper
+135  moonOni
+136  ALPHA-TOAD
+137  Kitsune_Tofu
+138  MochiGirl777
+139  lost.queen
+140  MasterLord404
+141  HONO_six9
+142  MIST_five-WOLF
+143  PlayerFox100
+144  goldNinja
+145  Byakugan_Wizard
+146  TheEpicQueen
+147  NEON-SHARK
+148  NoodleFox2000
+149  HeroMax77
+150  TheSavageCookie
+151  cosmic.cookie
+152  xX_Byakugan_Xx
+153  TheLittleWarrior
+154  GHOST-FOX
+155  WHITE-WOLF
+156  five-frost-ninja
+157  STORM-HUNTER
+158  RogueHikari26
+159  Big_Shark
+160  mad.monk
+161  Mega_Kraken
+162  TheCrazyOnigiri
+163  pro.fighter
+164  xX_Senpai_Xx
+165  RebelFan360
+166  azureSenpai
+167  ASH-DRAGON
+168  Tora_Pixel
+169  xX_Tora_Xx
+170  novaMizu
+171  mistRonin
+172  MIST_zero-VORTEX
+173  TheSuperKitten
+174  SKY-COMET
+175  stoneTora
+176  TheSuperQueen
+177  Chakra_Prince
+178  FIRE-CLAW
+179  KIBAKU_seven5
+180  two-red-kami
+181  azureKitsune
+182  CHUNIN_x2
+183  TENGU_eight6
+184  SilentChakra25
+185  JONIN_ten3
+186  GHOST_zero-COBRA
+187  SILVER-BEAR
+188  xX_Kunai_Xx
+189  mistKatana
+190  Mad_Bear
+191  BYAKUGAN_zero7
+192  NoodleGirl777
+193  HeroBoy2000
+194  xX_Jonin_Xx
+195  omegaChidori
+196  TheRoyalFighter
+197  Hyper_Cyclone
+198  Happy_Hydra
+199  HIKARI_seven2
+200  WATER_two-OWL
